@@ -10,7 +10,7 @@ def fetch_servers():
         "https://raw.githubusercontent.com/justVisiting992/xray-Config-Collector/main/vless_iran.txt",
         "https://raw.githubusercontent.com/justVisiting992/xray-Config-Collector/main/vmess_iran.txt",
         "****",
-        "https://raw.githubusercontent.com/sinavm/SVM/main/subscriptions/xray/normal/mix"
+        "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt"
     ]
 
     # None یعنی بدون محدودیت
