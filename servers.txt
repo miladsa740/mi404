@@ -1,80 +1,80 @@
-vmess://eyJhZGQiOiI2NC41MC4xNzkuNiIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMTM3MSIsInBzIjoi8J+HuvCfh7ggVVNBIHwgVk1FU1MgfCBUQ1Ag4oCiIFRMUyAwNyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@50.3.39.16:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇺🇸 USA | VLESS | TCP • Reality • Vision 04
-vmess://eyJhZGQiOiIyMTYuMTIyLjE4Ni42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InJhdyIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IvCfh7rwn4e4IFVTQSB8IFZNRVNTIHwgUkFXIOKAoiBUTFMgMDIiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYZDRHOXhuN0FnVDg4bXNDWUM5TVpmYXZNVXFkM2RXRk5BdnN3aTZLZmFEOVljZXhwdE1iUG40Y1NFQ0VNekRndkFNb21BV0pIeXdlcUplcjk5c3NNVllHSDZUSzhrNGM@216.172.144.199:40643#🇺🇸 78 - US - SS/AEAD - 40643
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#🇯🇵 205 - JP - SS/AEAD - 5555
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppam9Vd2Zkbmt6N21YNHBXZGtTcG1FaXhUWkN0MlRSbTFKRHI0QlNhQkFXa0x4WUdvWEJIWGFkRktZNUQ1WmZvVlR3cXN4NDZqQ21FVURuUVVpekpEWXJNN0I1YW5obnU@news.bushyjenz.cyou:42878#🇺🇸 83 - US - SS/AEAD - 42878
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.222.150:5555#🇯🇵 211 - JP - SS/AEAD - 5555
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRWUpjdTUxbWp2R3kyMERZeUdqOVJQV2NYS3cwRk5ZVERXTlUzZQ@194.38.23.137:51348#🇺🇦 74 - UA - SS/AEAD - 51348
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#🇨🇭 124 - CH - SS/AEAD - 443
-//subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
-vmess://eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjY3LjIyMC44NS40NiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoi8J+HuvCfh7ggVVNBIHwgVk1FU1MgfCBUQ1AgMDEiLCJzY3kiOiJhdXRvIiwic25pIjoiNjcuMjIwLjg1LjQ2IiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4WHY4ZVQ1VEhTN2NpUFVWUHJyVDZUYmhRa0pQcDFWak4yQm0ycW5DUUZicHdKQUEySHJCa1dESzlrNW9hQVlpcHpEVDNFcHZYV1FCMmh6UExoVzI4WTFFc3ExYmtZMnY@wiki.funnyzauber.monster:45341#🇺🇸 40 - US - SS/AEAD - 45341
-vmess://eyJhZGQiOiIxNDIuMjAyLjUxLjQyIiwiZnAiOiJjaHJvbWUiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4es8J+HpyBVSyB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDEiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInYiOiIyIn0=
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.154.126:5555#🇯🇵 218 - JP - SS/AEAD - 5555
-vless://d50a4001-5263-4e79-be17-9a8e39aa2bcc@23.27.98.35:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=ins.burmy.xyz#🇮🇩 Indonesia | VLESS | RAW • TLS • Vision
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#🇳🇱 132 - NL - SS/AEAD - 443
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@103.14.27.239:19999#🇧🇷 258 - BR - SS/AEAD - 19999
-vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21003?fp=random&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&security=reality&sid=f3602a3a1cf928b7&sni=www.cloudflare.com&type=tcp#🇨🇦 Canada | VLESS | TCP • Reality 01
-vmess://eyJhZGQiOiI4LjIxMy4xOTUuMzgiLCJhaWQiOiIwIiwiaWQiOiI1OWNiNDU0Ny05MGRmLTRhNDItODBhOS1mNjEwZDE1YjAzMjMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvMTExIiwicG9ydCI6IjMxNjc0IiwicHMiOiLwn4e58J+HrSBUaGFpbGFuZCB8IFZNRVNTIHwgV1MgMDEiLCJzY3kiOiJhdXRvIiwidGxzIjoiIiwidHlwZSI6IiIsInYiOiIyIn0=
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@83.245.45.7:52014?security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🇬🇧 UK | VLESS | TCP • Reality • Vision 01
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.197.190:5555#🇯🇵 208 - JP - SS/AEAD - 5555
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3dHJUeDJMRzRwMWUyMzdKNFR5RFdtOHViUkU3ajZteFBqanRyNEN2TU5xRzIza01mem9pTlNkZ3FmYVRUa0RlOTV3aHp1MndSMTFlZ0Vqd1duNVFnM0FBWU1yS1RDc2o@104.224.80.123:48048#🇸🇬 48 - SG - SS/AEAD - 48048
-vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi4xNDMiLCJhaWQiOiIwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJyYXciLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HuvCfh7ggVVNBIHwgVk1FU1MgfCBSQVcg4oCiIFRMUyAwMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.176:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🇧🇪 Belgium | VLESS | TCP • Reality • Vision 01
-vmess://eyJhZGQiOiI2NC4yMDQuMTQ3LjUzIiwiYWlkIjowLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTI3MCwicHMiOiLwn4ep8J+HqiBHZXJtYW55IHwgVk1FU1MgfCBUQ1Ag4oCiIFRMUyAwMSIsInNjeSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
-vless://b538377e-c372-414d-bd02-becfed21852f@104.24.196.20:443?type=ws&security=tls&sni=shazam.wbciran.com&fp=chrome&host=shazam.wbciran.com&path=%2FusiHjIz#🏴 Dynamic | VLESS | WS • TLS 01
-vless://c5499b59-f1f5-4245-83b7-dcc057ca4971@66.151.34.234:443?security=reality&pbk=4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY&sid=92&fp=chrome&sni=5post-gate.x5.ru&type=tcp&headerType=none&path=%2F#🇫🇮 Finland | VLESS | TCP • Reality 01
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.128.66.63:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🇺🇸 USA | VLESS | TCP • Reality • Vision 01
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@84.75.64.151:443?security=reality&sni=ab9f61x.de27.hopnode.icu&fp=firefox&pbk=dUaGw_Y9L3CegLxlRNaOZfzWM5hOCxCfDUthiBAjb2s&sid=e7679b0c4e887974&type=xhttp&path=%2Fcc16e528cd9d&mode=auto#🇩🇪 Germany | VLESS | XHTTP • Reality 01
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.86.50.16:52014?security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🇺🇸 USA | VLESS | TCP • Reality • Vision 02
-//support-url: https://t.me/An0nymou3Bot
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.6:443#🇺🇸 160 - US - SS/AEAD - 443
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#🇳🇱 138 - NL - SS/AEAD - 443
-vmess://eyJhZGQiOiI2Mi45My4xNjYuMTc0IiwiZnAiOiJjaHJvbWUiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4e48J+HqiBTd2VkZW4gfCBWTUVTUyB8IFRDUCDigKIgVExTIDAxIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ2IjoiMiJ9
-//profile-update-interval: 1
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#🇯🇵 217 - JP - SS/AEAD - 5555
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443#🇬🇧 158 - GB - SS/AEAD - 443
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.205:5555#🇯🇵 215 - JP - SS/AEAD - 5555
-vmess://eyJhZGQiOiIxNTcuMjU0LjI1MS4xNyIsImFpZCI6IjAiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7rwn4e4IFVTQSB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDYiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0ZXN0X25hbWUiOiIxMTEiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#🇯🇵 249 - JP - SS/AEAD - 5555
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.5.89:5555#🇯🇵 236 - JP - SS/AEAD - 5555
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDMTh4WnpMTGlkSU5jQTAyRFlWTWdI@46.246.98.155:44013#🇸🇪 60 - SE - SS/AEAD - 44013
-vmess://eyJhZGQiOiI4Mi4xNTMuNjIuNjkiLCJmcCI6ImNocm9tZSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjExMzcxIiwicHMiOiLwn4ep8J+HqiBHZXJtYW55IHwgVk1FU1MgfCBUQ1Ag4oCiIFRMUyAwMyIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidiI6IjIifQ==
-vmess://eyJhZGQiOiIxNjkuMTk3LjE0MS4xODkiLCJmcCI6ImNocm9tZSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7rwn4e4IFVTQSB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDEiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInYiOiIyIn0=
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.106.183.96:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇺🇸 USA | VLESS | TCP • Reality • Vision 05
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.30:5555#🇯🇵 224 - JP - SS/AEAD - 5555
-vless://dc156965-e152-4df6-9743-9c1f38d82cf3@5.75.195.83:56879?host=d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev&path=%2F%40Marisa_kristi&security=tls&sni=d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev&type=ws#☁️ Cloudflare | VLESS | WS • TLS 02
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206TUFZSTlHREFBWDd3UkE4bTN2QVlyWXNSUTViNWg2V0JlaDJsa0Vnek5GQT06clh6YWlUYzNFNUx4cm0xUi9CQS85empmalkzZ2U1TjhGL3RKYkEwU25SQT0@masterplus.mlbaz.ir:555#🇩🇪 34 - DE - SS/2022/BLAKE3 - 555
-vmess://eyJhZGQiOiIxNzguODMuMTE0LjI2IiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoicmF3IiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7jwn4esIFNpbmdhcG9yZSB8IFZNRVNTIHwgUkFXIOKAoiBUTFMgMDEiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGREtRa0tvVVF3a2NtNFY0eXNQTEw4OTRaVmV2WnVqc0JTdzhpVHp5UnBkbmdjODZGTU5iV0gxOGtueHFnVUpmUkNUWU1WWlNTdXRUWVlLVHpqZ2Z4dHRtTGlBQ3R0Qnk@lists.damnsanket.link:48048#🇸🇬 67 - SG - SS/AEAD - 48048
-vless://0a66dfee-7f0c-4a19-b2de-ba632facc32e@141.147.61.235:26261?type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg#🇩🇪 Germany | VLESS | TCP • Reality • Vision 01
-vless://b9024b95-9128-4e39-a4ec-1025088ed9f7@45.77.241.190:8441?security=tls&type=ws&path=%2F%40Marisa_kristi&host=kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev&packetEncoding=xudp&sni=kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev&fp=chrome#☁️ Cloudflare | VLESS | WS • TLS 01
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#🇺🇸 81 - US - SS/AEAD - 443
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#🇯🇵 230 - JP - SS/AEAD - 6666
-vmess://eyJhZGQiOiIxNzIuOTkuMTg5LjE3OSIsImZwIjoiZmlyZWZveCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh6vwn4e3IEZyYW5jZSB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDEiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInYiOiIyIn0=
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpyVEFYVUUxVHhqMlREVUFWNk9Dd1d3@jp.sth-outline.giize.com:1081#🇯🇵 150 - JP - SS/AEAD - 1081
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.187.57:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F#🇺🇸 USA | VLESS | WS • TLS 01
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3dHJUeDJMRzRwMWUyMzdKNFR5RFdtOHViUkU3ajZteFBqanRyNEN2TU5xRzIza01mem9pTlNkZ3FmYVRUa0RlOTV3aHp1MndSMTFlZ0Vqd1duNVFnM0FBWU1yS1RDc2o@lists.damnsanket.link:48048#🇸🇬 49 - SG - SS/AEAD - 48048
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#🇯🇵 226 - JP - SS/AEAD - 5555
-vmess://eyJhZGQiOiIxNTEuMjQ0LjIxMy4yNiIsImZwIjoiY2hyb21lIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+Hp/Cfh7cgQnJhemlsIHwgVk1FU1MgfCBUQ1Ag4oCiIFRMUyAwMSIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidiI6IjIifQ==
-vmess://eyJhZGQiOiI4Mi4xNTIuMTkyLjE2MSIsImZwIjoiY2hyb21lIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+Hp/Cfh6ogQmVsZ2l1bSB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDEiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInYiOiIyIn0=
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.183:5555#🇯🇵 210 - JP - SS/AEAD - 5555
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.198.176:5555#🇯🇵 209 - JP - SS/AEAD - 5555
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.27.11:5555#🇯🇵 204 - JP - SS/AEAD - 5555
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ@130.49.189.158:43558#🇦🇱 50 - AL - SS/AEAD - 43558
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#🇳🇱 139 - NL - SS/AEAD - 8080
-//profile-title: base64:QW5vbnltb3Vz
-vmess://eyJhZGQiOiI4Mi4xNTMuNjIuMTMzIiwiZnAiOiJjaHJvbWUiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMTM3MSIsInBzIjoi8J+HqfCfh6ogR2VybWFueSB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDIiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInYiOiIyIn0=
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.190:5555#🇯🇵 248 - JP - SS/AEAD - 5555
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.151:5555#🇯🇵 245 - JP - SS/AEAD - 5555
-vless://0fcaa241-ef61-41a2-89b8-55e8e668ead8@217.217.250.170:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.ubuntu.com&fp=chrome&pbk=wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro&sid=79ce32eef8138ae8#🇮🇳 India | VLESS | TCP • Reality • Vision 01
-vless://9f6cb107-93db-4b1a-baf8-8b557d9f0921@48.102.167.68:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=reality&encryption=none&pbk=JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=b79e34c67850ba15#🇳🇱 Netherlands | VLESS | TCP • Reality • Vision 02
-vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi4xNTAiLCJmcCI6ImNocm9tZSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjExMzcxIiwicHMiOiLwn4e68J+HuCBVU0EgfCBWTUVTUyB8IFRDUCDigKIgVExTIDA1Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ2IjoiMiJ9
-vmess://eyJhZGQiOiI2OC42Ny4xOTkuMjMxIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMTM3MSIsInBzIjoi8J+HuvCfh7ggVVNBIHwgVk1FU1MgfCBUQ1Ag4oCiIFRMUyAwMiIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidiI6IjIifQ==
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@95.155.131.43:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#🇳🇱 Netherlands | VLESS | TCP • Reality • Vision 01
-//profile-web-page-url: https://github.com/4n0nymou3
-vmess://eyJhZGQiOiIxNjkuMTk3LjE0MS4yMzEiLCJmcCI6ImNocm9tZSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7rwn4e4IFVTQSB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDQiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInYiOiIyIn0=
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.106:52014?flow=xtls-rprx-vision&fp=chrome&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇩🇪 Germany | VLESS | TCP • Reality • Vision 02
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@193.151.160.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇺🇸 USA | VLESS | TCP • Reality • Vision 03
 vmess://eyJhZGQiOiIxNDIuMjAyLjQ5LjEwNSIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEQzQUYzNSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTI3MCwicHMiOiLwn4e68J+HuCBVU0EgfCBWTUVTUyB8IFRDUCDigKIgVExTIDAzIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0=
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@139.64.165.217:19999#🇺🇸 274 - US - SS/AEAD - 19999
+vless://0fcaa241-ef61-41a2-89b8-55e8e668ead8@217.217.250.170:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.ubuntu.com&fp=chrome&pbk=wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro&sid=79ce32eef8138ae8#🇮🇳 India | VLESS | TCP • Reality • Vision 01
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@193.151.160.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇺🇸 USA | VLESS | TCP • Reality • Vision 03
+vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi4xNDMiLCJhaWQiOiIwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJyYXciLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HuvCfh7ggVVNBIHwgVk1FU1MgfCBSQVcg4oCiIFRMUyAwMSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443#🇬🇧 161 - GB - SS/AEAD - 443
+vmess://eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjY3LjIyMC44NS40NiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoi8J+HuvCfh7ggVVNBIHwgVk1FU1MgfCBUQ1AgMDEiLCJzY3kiOiJhdXRvIiwic25pIjoiNjcuMjIwLjg1LjQ2IiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#🇳🇱 134 - NL - SS/AEAD - 443
+vmess://eyJhZGQiOiIxNjkuMTk3LjE0MS4yMzEiLCJmcCI6ImNocm9tZSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7rwn4e4IFVTQSB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDQiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInYiOiIyIn0=
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplRGZON1NPRFFjZUlPbUlBYnRKSnRL@198.98.53.130:443#🇺🇸 79 - US - SS/AEAD - 443
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.86.50.16:52014?security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🇺🇸 USA | VLESS | TCP • Reality • Vision 02
+vmess://eyJhZGQiOiI2OC42Ny4xOTkuMjMxIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMTM3MSIsInBzIjoi8J+HuvCfh7ggVVNBIHwgVk1FU1MgfCBUQ1Ag4oCiIFRMUyAwMiIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidiI6IjIifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@109.104.152.96:19999#🇺🇸 269 - US - SS/AEAD - 19999
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206TUFZSTlHREFBWDd3UkE4bTN2QVlyWXNSUTViNWg2V0JlaDJsa0Vnek5GQT06clh6YWlUYzNFNUx4cm0xUi9CQS85empmalkzZ2U1TjhGL3RKYkEwU25SQT0@masterplus.mlbaz.ir:555#🇩🇪 34 - DE - SS/2022/BLAKE3 - 555
+vmess://eyJhZGQiOiIyMTYuMTIyLjE4Ni42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InJhdyIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IvCfh7rwn4e4IFVTQSB8IFZNRVNTIHwgUkFXIOKAoiBUTFMgMDIiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555#🇯🇵 216 - JP - SS/AEAD - 5555
+vmess://eyJhZGQiOiI4LjIxMy4xOTUuMzgiLCJhaWQiOiIwIiwiaWQiOiI1OWNiNDU0Ny05MGRmLTRhNDItODBhOS1mNjEwZDE1YjAzMjMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvMTExIiwicG9ydCI6IjMxNjc0IiwicHMiOiLwn4e58J+HrSBUaGFpbGFuZCB8IFZNRVNTIHwgV1MgMDEiLCJzY3kiOiJhdXRvIiwidGxzIjoiIiwidHlwZSI6IiIsInYiOiIyIn0=
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.27.11:5555#🇯🇵 206 - JP - SS/AEAD - 5555
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.187.57:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F#🇺🇸 USA | VLESS | WS • TLS 01
+//subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
+vmess://eyJhZGQiOiI2Mi45My4xNjYuMTc0IiwiZnAiOiJjaHJvbWUiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4e48J+HqiBTd2VkZW4gfCBWTUVTUyB8IFRDUCDigKIgVExTIDAxIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ2IjoiMiJ9
+//profile-title: base64:QW5vbnltb3Vz
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDMTh4WnpMTGlkSU5jQTAyRFlWTWdI@46.246.98.155:44013#🇸🇪 59 - SE - SS/AEAD - 44013
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.190:5555#🇯🇵 252 - JP - SS/AEAD - 5555
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3dHJUeDJMRzRwMWUyMzdKNFR5RFdtOHViUkU3ajZteFBqanRyNEN2TU5xRzIza01mem9pTlNkZ3FmYVRUa0RlOTV3aHp1MndSMTFlZ0Vqd1duNVFnM0FBWU1yS1RDc2o@lists.damnsanket.link:48048#🇸🇬 49 - SG - SS/AEAD - 48048
+vmess://eyJhZGQiOiI4Mi4xNTIuMTkyLjE2MSIsImZwIjoiY2hyb21lIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+Hp/Cfh6ogQmVsZ2l1bSB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDEiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInYiOiIyIn0=
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#🇨🇭 126 - CH - SS/AEAD - 443
+vless://c5499b59-f1f5-4245-83b7-dcc057ca4971@66.151.34.234:443?security=reality&pbk=4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY&sid=92&fp=chrome&sni=5post-gate.x5.ru&type=tcp&headerType=none&path=%2F#🇫🇮 Finland | VLESS | TCP • Reality 01
+vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi4xNTAiLCJmcCI6ImNocm9tZSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjExMzcxIiwicHMiOiLwn4e68J+HuCBVU0EgfCBWTUVTUyB8IFRDUCDigKIgVExTIDA1Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ2IjoiMiJ9
+vless://9f6cb107-93db-4b1a-baf8-8b557d9f0921@48.102.167.68:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=reality&encryption=none&pbk=JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=b79e34c67850ba15#🇳🇱 Netherlands | VLESS | TCP • Reality • Vision 02
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#🇯🇵 205 - JP - SS/AEAD - 5555
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppam9Vd2Zkbmt6N21YNHBXZGtTcG1FaXhUWkN0MlRSbTFKRHI0QlNhQkFXa0x4WUdvWEJIWGFkRktZNUQ1WmZvVlR3cXN4NDZqQ21FVURuUVVpekpEWXJNN0I1YW5obnU@news.bushyjenz.cyou:42878#🇺🇸 81 - US - SS/AEAD - 42878
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.128.66.63:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🇺🇸 USA | VLESS | TCP • Reality • Vision 01
+vless://d50a4001-5263-4e79-be17-9a8e39aa2bcc@23.27.98.35:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=ins.burmy.xyz#🇮🇩 Indonesia | VLESS | RAW • TLS • Vision
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.52:5555#🇯🇵 233 - JP - SS/AEAD - 5555
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.176:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🇧🇪 Belgium | VLESS | TCP • Reality • Vision 01
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGREtRa0tvVVF3a2NtNFY0eXNQTEw4OTRaVmV2WnVqc0JTdzhpVHp5UnBkbmdjODZGTU5iV0gxOGtueHFnVUpmUkNUWU1WWlNTdXRUWVlLVHpqZ2Z4dHRtTGlBQ3R0Qnk@lists.damnsanket.link:48048#🇸🇬 66 - SG - SS/AEAD - 48048
+//support-url: https://t.me/An0nymou3Bot
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@140.150.199.18:19999#🇺🇸 276 - US - SS/AEAD - 19999
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpER2p0VjYzYVBXM0U@67.220.73.247:443#🇺🇸 63 - US - SS/AEAD - 443
+vmess://eyJhZGQiOiI4Mi4xNTMuNjIuNjkiLCJmcCI6ImNocm9tZSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjExMzcxIiwicHMiOiLwn4ep8J+HqiBHZXJtYW55IHwgVk1FU1MgfCBUQ1Ag4oCiIFRMUyAwMyIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidiI6IjIifQ==
+vmess://eyJhZGQiOiI4Mi4xNTMuNjIuMTMzIiwiZnAiOiJjaHJvbWUiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMTM3MSIsInBzIjoi8J+HqfCfh6ogR2VybWFueSB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDIiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInYiOiIyIn0=
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@109.104.152.52:19999#🇺🇸 267 - US - SS/AEAD - 19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.200.18:19999#🇺🇸 271 - US - SS/AEAD - 19999
+vmess://eyJhZGQiOiIxNzguODMuMTE0LjI2IiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoicmF3IiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7jwn4esIFNpbmdhcG9yZSB8IFZNRVNTIHwgUkFXIOKAoiBUTFMgMDEiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206TUFZSTlHREFBWDd3UkE4bTN2QVlyWXNSUTViNWg2V0JlaDJsa0Vnek5GQT06clh6YWlUYzNFNUx4cm0xUi9CQS85empmalkzZ2U1TjhGL3RKYkEwU25SQT0@185.199.71.118:555#🇩🇪 33 - DE - SS/2022/BLAKE3 - 555
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@95.155.131.43:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#🇳🇱 Netherlands | VLESS | TCP • Reality • Vision 01
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYZDRHOXhuN0FnVDg4bXNDWUM5TVpmYXZNVXFkM2RXRk5BdnN3aTZLZmFEOVljZXhwdE1iUG40Y1NFQ0VNekRndkFNb21BV0pIeXdlcUplcjk5c3NNVllHSDZUSzhrNGM@216.172.144.199:40643#🇺🇸 77 - US - SS/AEAD - 40643
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4WHY4ZVQ1VEhTN2NpUFVWUHJyVDZUYmhRa0pQcDFWak4yQm0ycW5DUUZicHdKQUEySHJCa1dESzlrNW9hQVlpcHpEVDNFcHZYV1FCMmh6UExoVzI4WTFFc3ExYmtZMnY@wiki.funnyzauber.monster:45341#🇺🇸 40 - US - SS/AEAD - 45341
+vmess://eyJhZGQiOiIxNzIuOTkuMTg5LjE3OSIsImZwIjoiZmlyZWZveCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh6vwn4e3IEZyYW5jZSB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDEiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInYiOiIyIn0=
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3dHJUeDJMRzRwMWUyMzdKNFR5RFdtOHViUkU3ajZteFBqanRyNEN2TU5xRzIza01mem9pTlNkZ3FmYVRUa0RlOTV3aHp1MndSMTFlZ0Vqd1duNVFnM0FBWU1yS1RDc2o@104.224.80.123:48048#🇸🇬 48 - SG - SS/AEAD - 48048
+vmess://eyJhZGQiOiIxNjkuMTk3LjE0MS4xODkiLCJmcCI6ImNocm9tZSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7rwn4e4IFVTQSB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDEiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInYiOiIyIn0=
+//profile-web-page-url: https://github.com/4n0nymou3
+vless://0a66dfee-7f0c-4a19-b2de-ba632facc32e@141.147.61.235:26261?type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg#🇩🇪 Germany | VLESS | TCP • Reality • Vision 01
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.242:19999#🇺🇸 264 - US - SS/AEAD - 19999
+vless://b9024b95-9128-4e39-a4ec-1025088ed9f7@45.77.241.190:8441?security=tls&type=ws&path=%2F%40Marisa_kristi&host=kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev&packetEncoding=xudp&sni=kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev&fp=chrome#☁️ Cloudflare | VLESS | WS • TLS 01
+vmess://eyJhZGQiOiI2NC4yMDQuMTQ3LjUzIiwiYWlkIjowLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTI3MCwicHMiOiLwn4ep8J+HqiBHZXJtYW55IHwgVk1FU1MgfCBUQ1Ag4oCiIFRMUyAwMSIsInNjeSI6ImF1dG8iLCJzZWN1cml0eSI6ImF1dG8iLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.158:5555#🇯🇵 238 - JP - SS/AEAD - 5555
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@103.14.27.239:19999#🇧🇷 262 - BR - SS/AEAD - 19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@139.64.164.118:19999#🇺🇸 272 - US - SS/AEAD - 19999
+vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21003?fp=random&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&security=reality&sid=f3602a3a1cf928b7&sni=www.cloudflare.com&type=tcp#🇨🇦 Canada | VLESS | TCP • Reality 01
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRWUpjdTUxbWp2R3kyMERZeUdqOVJQV2NYS3cwRk5ZVERXTlUzZQ@194.38.23.137:51348#🇺🇦 73 - UA - SS/AEAD - 51348
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.164:5555#🇯🇵 215 - JP - SS/AEAD - 5555
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@83.245.45.7:52014?security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🇬🇧 UK | VLESS | TCP • Reality • Vision 01
+vless://dc156965-e152-4df6-9743-9c1f38d82cf3@5.75.195.83:56879?host=d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev&path=%2F%40Marisa_kristi&security=tls&sni=d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev&type=ws#☁️ Cloudflare | VLESS | WS • TLS 02
+vmess://eyJhZGQiOiIxNTcuMjU0LjI1MS4xNyIsImFpZCI6IjAiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7rwn4e4IFVTQSB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDYiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0ZXN0X25hbWUiOiIxMTEiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@140.150.199.34:19999#🇺🇸 277 - US - SS/AEAD - 19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@103.14.27.77:19999#🇧🇷 265 - BR - SS/AEAD - 19999
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.32.129:5555#🇯🇵 204 - JP - SS/AEAD - 5555
+vless://b538377e-c372-414d-bd02-becfed21852f@104.24.196.20:443?type=ws&security=tls&sni=shazam.wbciran.com&fp=chrome&host=shazam.wbciran.com&path=%2FusiHjIz#🏴 Dynamic | VLESS | WS • TLS 01
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.185:5555#🇯🇵 248 - JP - SS/AEAD - 5555
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@84.75.64.151:443?security=reality&sni=ab9f61x.de27.hopnode.icu&fp=firefox&pbk=dUaGw_Y9L3CegLxlRNaOZfzWM5hOCxCfDUthiBAjb2s&sid=e7679b0c4e887974&type=xhttp&path=%2Fcc16e528cd9d&mode=auto#🇩🇪 Germany | VLESS | XHTTP • Reality 01
+vmess://eyJhZGQiOiI2NC41MC4xNzkuNiIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMTM3MSIsInBzIjoi8J+HuvCfh7ggVVNBIHwgVk1FU1MgfCBUQ1Ag4oCiIFRMUyAwNyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9
+vmess://eyJhZGQiOiIxNTEuMjQ0LjIxMy4yNiIsImZwIjoiY2hyb21lIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+Hp/Cfh7cgQnJhemlsIHwgVk1FU1MgfCBUQ1Ag4oCiIFRMUyAwMSIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidiI6IjIifQ==
+//profile-update-interval: 1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@140.150.199.50:19999#🇺🇸 278 - US - SS/AEAD - 19999
+vmess://eyJhZGQiOiIxNDIuMjAyLjUxLjQyIiwiZnAiOiJjaHJvbWUiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4es8J+HpyBVSyB8IFZNRVNTIHwgVENQIOKAoiBUTFMgMDEiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInYiOiIyIn0=
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.106:52014?flow=xtls-rprx-vision&fp=chrome&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇩🇪 Germany | VLESS | TCP • Reality • Vision 02
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@216.106.183.96:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇺🇸 USA | VLESS | TCP • Reality • Vision 05
